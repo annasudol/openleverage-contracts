@@ -17,3 +17,4 @@ yarn.lock
 /eth-gas-report.md
 /truffle-config.js
 truffle-config.js
+config.bat
